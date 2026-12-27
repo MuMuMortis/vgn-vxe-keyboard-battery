@@ -6,8 +6,7 @@ the 2.4G dongle or the USB cable.
 This is a standalone fork of [PyFlat's Device Battery Info](https://github.com/PyFlat/Device-Battery-Info),
 trimmed down to VGN/VXE keyboards only. The **Battery panel** and **Battery tile** widgets, their
 settings, the variables, the events and Macro Deck's battery catalog support are kept from the
-original. Everything that is not a VGN/VXE keyboard (PC, phone, Bluetooth, KDE Connect, other brands)
-has been removed.
+original.
 
 - **Two widgets:** the **Battery panel** shows several keyboards at once, the **Battery tile** shows one
   keyboard large. Colours, icons and what each widget shows are up to you.
