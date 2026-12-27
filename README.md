@@ -68,7 +68,7 @@ This project is released under the [MIT license](LICENSE).
 
 这是一个 Macro Deck 3 插件，在你的面板上显示 VGN 和 VXE 键盘的电量，数据通过 2.4G 接收器或 USB 线读取。
 
-本项目是 [PyFlat 的 Device Battery Info](https://github.com/PyFlat/Device-Battery-Info) 的独立分支，只保留了 VGN/VXE 键盘。原版的 **Battery panel** 和 **Battery tile** Widget、它们的设置、变量、事件以及 Macro Deck 电池目录支持全部保留；电脑、手机、蓝牙、KDE Connect 和其他品牌设备的功能均已移除。
+本项目是 [PyFlat 的 Device Battery Info](https://github.com/PyFlat/Device-Battery-Info) 的独立分支，只保留了 VGN/VXE 键盘。原版的 **Battery panel** 和 **Battery tile** Widget、它们的设置、变量、事件以及 Macro Deck 电池目录支持全部保留。
 
 - **两个 Widget**：**Battery panel** 可以同时显示多把键盘，**Battery tile** 用大号样式显示一把键盘。颜色、图标和显示的设备都由你决定。
 - **每把键盘都有变量和事件**：可以把电量、充电状态或充满所需时间显示在任意按钮上，也可以在开始/停止充电或电量低时触发自动化。
