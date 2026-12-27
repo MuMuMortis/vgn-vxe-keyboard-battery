@@ -1,0 +1,48 @@
+{
+  "$schema": "https://schemas.macro-deck.app/plugin-manifest-v1.schema.json",
+  "manifestVersion": 1,
+  "id": "com.mumumortis.vgn-vxe-keyboard-battery",
+  "name": "VGN/VXE Keyboard Battery",
+  "version": "1.0.0",
+  "description": "Battery levels for VGN and VXE keyboards over their 2.4G dongle or cable, with a custom deck widget.",
+  "icon": "Assets/icon.svg",
+  "entrypoints": {
+    "win-x64": {
+      "executable": "runtimes/win-x64/DeviceBatteryInfo.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    },
+    "osx-arm64": {
+      "executable": "runtimes/osx-arm64/DeviceBatteryInfo.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    },
+    "linux-x64": {
+      "executable": "runtimes/linux-x64/DeviceBatteryInfo.dll",
+      "runtime": {
+        "kind": "FrameworkDependent",
+        "dotnetVersion": "10.0"
+      }
+    }
+  },
+  "publisher": {
+    "name": "MuMu"
+  },
+  "license": "MIT",
+  "permissions": [
+    "device:usb"
+  ],
+  "ai": {
+    "interaction": false,
+    "generatedContent": false,
+    "generatedAssets": false
+  },
+  "compatibility": {
+    "macroDeck": ">=3.0.0"
+  },
+  "repository": "https://github.com/MuMuMortis/vgn-vxe-keyboard-battery"
+}

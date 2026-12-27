@@ -1,0 +1,11 @@
+# Lets the user logged in at the seat open the hidraw nodes of the keyboards this plugin reads,
+# and nothing else: one line per supported USB product id, never a whole vendor.
+# The file name must sort before 73-seat-late.rules, which is where the uaccess tag is applied.
+# Install it as described in docs/linux-setup.md.
+
+# VXE V87, VXE75, VXE75 V2 and the VGN weisheng keyboards on the 320F cable or 2.4G dongle
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="320f", ATTRS{idProduct}=="5088", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="320f", ATTRS{idProduct}=="5055", TAG+="uaccess"
+# VGN S87
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="373b", ATTRS{idProduct}=="1029", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="373b", ATTRS{idProduct}=="1028", TAG+="uaccess"

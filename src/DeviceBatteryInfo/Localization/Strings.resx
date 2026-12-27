@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <!-- The default-language file. Every translation is checked against it and the fallback chain ends
+       here, so it is required even for a plugin that ships one language. Add a language by adding
+       Localization/Strings.<culture>.resx beside it (Strings.de.resx, Strings.pt-BR.resx).
+       A dotted key becomes a nested class: Actions.Refresh.Name is Strings.Actions.Refresh.Name(). -->
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>2.0</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+
+    <data name="Actions.Refresh.Name" xml:space="preserve">
+        <value>Refresh battery levels</value>
+    </data>
+    <data name="Actions.Refresh.Description" xml:space="preserve">
+        <value>Polls every configured battery source now instead of waiting for the next interval.</value>
+    </data>
+
+    <data name="Variables.Percent.DisplayName" xml:space="preserve">
+        <value>{device} battery level</value>
+    </data>
+    <data name="Variables.Percent.Description" xml:space="preserve">
+        <value>Charge level of {device}, from 0 to 100.</value>
+    </data>
+    <data name="Variables.Status.DisplayName" xml:space="preserve">
+        <value>{device} battery status</value>
+    </data>
+    <data name="Variables.Status.Description" xml:space="preserve">
+        <value>One of unknown, discharging, charging or full for {device}.</value>
+    </data>
+    <data name="Variables.Charging.DisplayName" xml:space="preserve">
+        <value>{device} is charging</value>
+    </data>
+    <data name="Variables.Charging.Description" xml:space="preserve">
+        <value>True while {device} is charging.</value>
+    </data>
+    <data name="Variables.Online.DisplayName" xml:space="preserve">
+        <value>{device} battery reachable</value>
+    </data>
+    <data name="Variables.Online.Description" xml:space="preserve">
+        <value>True while {device} is returning a fresh reading.</value>
+    </data>
+    <data name="Variables.TimeToFull.DisplayName" xml:space="preserve">
+        <value>{device} time to full</value>
+    </data>
+    <data name="Variables.TimeToFull.Description" xml:space="preserve">
+        <value>Estimated time until {device} finishes charging, when the source reports it.</value>
+    </data>
+    <data name="Variables.Trend.DisplayName" xml:space="preserve">
+        <value>{device} battery trend</value>
+    </data>
+    <data name="Variables.Trend.Description" xml:space="preserve">
+        <value>How much {device}'s charge has moved recently, as a signed percentage over the window it covers, for example -13%/1h or +28%/30m. Empty until enough history has built up.</value>
+    </data>
+    <data name="Variables.TrendRate.DisplayName" xml:space="preserve">
+        <value>{device} battery rate</value>
+    </data>
+    <data name="Variables.TrendRate.Description" xml:space="preserve">
+        <value>Signed rate of change for {device} in percent per hour, normalized from the same recent window as the battery trend.</value>
+    </data>
+
+    <data name="Events.ChargingStarted.Name" xml:space="preserve">
+        <value>Charging started</value>
+    </data>
+    <data name="Events.ChargingStarted.Description" xml:space="preserve">
+        <value>A device started charging.</value>
+    </data>
+    <data name="Events.ChargingStopped.Name" xml:space="preserve">
+        <value>Charging stopped</value>
+    </data>
+    <data name="Events.ChargingStopped.Description" xml:space="preserve">
+        <value>A device stopped charging.</value>
+    </data>
+    <data name="Events.BatteryLow.Name" xml:space="preserve">
+        <value>Battery low</value>
+    </data>
+    <data name="Events.BatteryLow.Description" xml:space="preserve">
+        <value>A device dropped to the low-battery threshold while not charging.</value>
+    </data>
+    <data name="Events.Field.Device.Label" xml:space="preserve">
+        <value>Device</value>
+    </data>
+    <data name="Events.Field.Percent.Label" xml:space="preserve">
+        <value>Battery level</value>
+    </data>
+
+    <data name="Widgets.Panel.Name" xml:space="preserve">
+        <value>Battery panel</value>
+    </data>
+    <data name="Widgets.Panel.Description" xml:space="preserve">
+        <value>A list of your devices with level, charging state and time to full.</value>
+    </data>
+    <data name="Widgets.Tile.Name" xml:space="preserve">
+        <value>Battery tile</value>
+    </data>
+    <data name="Widgets.Tile.Description" xml:space="preserve">
+        <value>A single device's battery level on one key.</value>
+    </data>
+    <data name="Widgets.Empty" xml:space="preserve">
+        <value>No devices configured. Add one in the plugin settings.</value>
+    </data>
+    <data name="Widgets.TimeToFull" xml:space="preserve">
+        <value>{time} to full</value>
+    </data>
+    <data name="Widgets.Caption.Charging" xml:space="preserve">
+        <value>charging</value>
+    </data>
+    <data name="Widgets.Caption.ChargingEta" xml:space="preserve">
+        <value>{time} to full</value>
+    </data>
+    <data name="Widgets.Caption.Full" xml:space="preserve">
+        <value>full</value>
+    </data>
+    <data name="Widgets.Caption.NoSignal" xml:space="preserve">
+        <value>no signal</value>
+    </data>
+    <data name="Widgets.Config.Tabs.Devices" xml:space="preserve">
+        <value>Devices</value>
+    </data>
+    <data name="Widgets.Config.Tabs.Icons" xml:space="preserve">
+        <value>Icons</value>
+    </data>
+    <data name="Widgets.Config.Tabs.Appearance" xml:space="preserve">
+        <value>Appearance</value>
+    </data>
+    <data name="Widgets.Config.Show.Heading" xml:space="preserve">
+        <value>Show</value>
+    </data>
+    <data name="Widgets.Config.Devices.Label" xml:space="preserve">
+        <value>Devices</value>
+    </data>
+    <data name="Widgets.Config.Devices.External" xml:space="preserve">
+        <value>{device} - {provider}</value>
+        <comment>A device another plugin reports to Macro Deck, followed by that plugin's name.</comment>
+    </data>
+    <data name="Widgets.Config.Icons.Description" xml:space="preserve">
+        <value>Optional. Pick an icon from your icon packs to show instead of the built-in symbol.</value>
+    </data>
+    <data name="Widgets.Config.Title.Label" xml:space="preserve">
+        <value>Heading</value>
+    </data>
+    <data name="Widgets.Config.Title.Description" xml:space="preserve">
+        <value>Shown above the devices. Leave empty for no heading.</value>
+    </data>
+    <data name="Widgets.Config.Sort.Label" xml:space="preserve">
+        <value>Order</value>
+    </data>
+    <data name="Widgets.Config.Sort.Manual" xml:space="preserve">
+        <value>As listed above</value>
+    </data>
+    <data name="Widgets.Config.Sort.LowestFirst" xml:space="preserve">
+        <value>Lowest battery first</value>
+    </data>
+    <data name="Widgets.Config.Sort.Alphabetical" xml:space="preserve">
+        <value>By name (A to Z)</value>
+    </data>
+    <data name="Widgets.Config.Sort.ChargingFirst" xml:space="preserve">
+        <value>Charging first</value>
+    </data>
+    <data name="Widgets.Config.ShowBar.Label" xml:space="preserve">
+        <value>Level ring or bar</value>
+    </data>
+    <data name="Widgets.Config.Layout.Label" xml:space="preserve">
+        <value>Layout</value>
+    </data>
+    <data name="Widgets.Config.Layout.Rings" xml:space="preserve">
+        <value>Rings</value>
+    </data>
+    <data name="Widgets.Config.Layout.List" xml:space="preserve">
+        <value>List</value>
+    </data>
+    <data name="Widgets.Config.Colors.Heading" xml:space="preserve">
+        <value>Colours</value>
+    </data>
+    <data name="Widgets.Config.Colors.Label" xml:space="preserve">
+        <value>Scheme</value>
+    </data>
+    <data name="Widgets.Config.Colors.LevelsCharging" xml:space="preserve">
+        <value>Level, cyan when charging</value>
+    </data>
+    <data name="Widgets.Config.Colors.Levels" xml:space="preserve">
+        <value>Level</value>
+    </data>
+    <data name="Widgets.Config.Colors.Simple" xml:space="preserve">
+        <value>Green and red</value>
+    </data>
+    <data name="Widgets.Config.Colors.Device" xml:space="preserve">
+        <value>Device type</value>
+    </data>
+    <data name="Widgets.Config.Colors.Gradient" xml:space="preserve">
+        <value>Gradient</value>
+    </data>
+    <data name="Widgets.Config.Colors.Custom" xml:space="preserve">
+        <value>Custom colour</value>
+    </data>
+    <data name="Widgets.Config.RingColor.Label" xml:space="preserve">
+        <value>Ring colour</value>
+    </data>
+    <data name="Widgets.Config.IconColor.Label" xml:space="preserve">
+        <value>Icon colour</value>
+    </data>
+    <data name="Widgets.Config.IconColor.Description" xml:space="preserve">
+        <value>Optional. Colours every device icon, including your own icons. Empty keeps the ring colour for the built-in symbols and your icons' own colours.</value>
+    </data>
+    <data name="Widgets.Config.Thresholds.Label" xml:space="preserve">
+        <value>Colour thresholds</value>
+    </data>
+    <data name="Widgets.Config.Thresholds.Description" xml:space="preserve">
+        <value>Drag a handle to move where a colour starts. Click the bar to add a colour.</value>
+    </data>
+    <data name="Widgets.Config.LowInRed.Label" xml:space="preserve">
+        <value>Low battery in red</value>
+    </data>
+    <data name="Widgets.Config.ListAlign.Label" xml:space="preserve">
+        <value>Row alignment</value>
+    </data>
+    <data name="Widgets.Config.ListAlign.Top" xml:space="preserve">
+        <value>Top</value>
+    </data>
+    <data name="Widgets.Config.ListAlign.Center" xml:space="preserve">
+        <value>Center</value>
+    </data>
+    <data name="Widgets.Config.ListAlign.Bottom" xml:space="preserve">
+        <value>Bottom</value>
+    </data>
+    <data name="Widgets.Config.ShowNames.Label" xml:space="preserve">
+        <value>Device names</value>
+    </data>
+    <data name="Widgets.Config.ShowPercent.Label" xml:space="preserve">
+        <value>Percentage</value>
+    </data>
+    <data name="Widgets.Config.ShowCharging.Label" xml:space="preserve">
+        <value>Charging indicator</value>
+    </data>
+    <data name="Widgets.Config.ShowTimeToFull.Label" xml:space="preserve">
+        <value>Time to full</value>
+    </data>
+    <data name="Widgets.Config.ShowTrend.Label" xml:space="preserve">
+        <value>Battery trend</value>
+    </data>
+    <data name="Widgets.Config.LowThreshold.Label" xml:space="preserve">
+        <value>Low battery at (%)</value>
+    </data>
+    <data name="Widgets.Config.RingSize.Label" xml:space="preserve">
+        <value>Ring size (%)</value>
+    </data>
+    <data name="Widgets.Config.RingStyle.Label" xml:space="preserve">
+        <value>Ring style</value>
+    </data>
+    <data name="Widgets.Config.RingStyle.Ring" xml:space="preserve">
+        <value>Ring</value>
+    </data>
+    <data name="Widgets.Config.RingStyle.Arc" xml:space="preserve">
+        <value>Arc</value>
+    </data>
+    <data name="Widgets.Config.NamePosition.Label" xml:space="preserve">
+        <value>Device name</value>
+    </data>
+    <data name="Widgets.Config.NamePosition.Below" xml:space="preserve">
+        <value>Below ring</value>
+    </data>
+    <data name="Widgets.Config.NamePosition.Inside" xml:space="preserve">
+        <value>In ring</value>
+    </data>
+
+    <data name="ConfigFlow.Device.Title" xml:space="preserve">
+        <value>Add a battery device</value>
+    </data>
+    <data name="ConfigFlow.Device.EditTitle" xml:space="preserve">
+        <value>Edit {device}</value>
+    </data>
+    <data name="ConfigFlow.Device.Description" xml:space="preserve">
+        <value>Each device you add here appears in the widgets and as its own set of variables. Add one entry per device.</value>
+    </data>
+    <data name="ConfigFlow.Device.DetailsTitle" xml:space="preserve">
+        <value>{device} settings</value>
+    </data>
+    <data name="ConfigFlow.Device.DetailsDescription" xml:space="preserve">
+        <value>How to reach this device. Go back to change its name or type.</value>
+    </data>
+    <data name="ConfigFlow.Device.UnknownStep" xml:space="preserve">
+        <value>That step is not part of this flow.</value>
+    </data>
+    <data name="ConfigFlow.Device.FixFields" xml:space="preserve">
+        <value>Please correct the highlighted fields.</value>
+    </data>
+    <data name="ConfigFlow.Device.Name.Label" xml:space="preserve">
+        <value>Display name</value>
+    </data>
+    <data name="ConfigFlow.Device.Category.Label" xml:space="preserve">
+        <value>Device type</value>
+    </data>
+    <data name="ConfigFlow.Device.Category.AdbPhone" xml:space="preserve">
+        <value>Android phone (adb)</value>
+    </data>
+    <data name="ConfigFlow.Device.Category.Bluetooth" xml:space="preserve">
+        <value>Bluetooth device</value>
+    </data>
+    <data name="ConfigFlow.Device.Category.KdeConnect" xml:space="preserve">
+        <value>KDE Connect device</value>
+    </data>
+    <data name="ConfigFlow.Device.Category.System" xml:space="preserve">
+        <value>This computer</value>
+    </data>
+    <data name="ConfigFlow.Device.Category.Other" xml:space="preserve">
+        <value>Other devices</value>
+    </data>
+    <data name="ConfigFlow.Device.Other.Title" xml:space="preserve">
+        <value>Pick your device</value>
+    </data>
+    <data name="ConfigFlow.Device.Other.Description" xml:space="preserve">
+        <value>Choose the brand, then the model. Device not listed? See the link below for how to add it.</value>
+    </data>
+    <data name="ConfigFlow.Device.Other.Brand.Label" xml:space="preserve">
+        <value>Brand</value>
+    </data>
+    <data name="ConfigFlow.Device.Other.Model.Label" xml:space="preserve">
+        <value>Model</value>
+    </data>
+    <data name="ConfigFlow.Device.Other.Model.Invalid" xml:space="preserve">
+        <value>Pick a model for the selected brand.</value>
+    </data>
+    <data name="ConfigFlow.Device.Other.AddMissingLink" xml:space="preserve">
+        <value>How to add a device that is not listed</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddress.Label" xml:space="preserve">
+        <value>adb serial or address (host:port)</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddress.Description" xml:space="preserve">
+        <value>The phone's serial as adb lists it, or host:port for wireless debugging. The plugin uses Macro Deck's own adb connection: turn on Settings &gt; ADB and "Allow plugins to use ADB".</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddress.ListDescription" xml:space="preserve">
+        <value>Pick a phone Macro Deck's adb connection sees right now. Not listed? Enter its serial or address manually below.</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddress.OptionWithBattery" xml:space="preserve">
+        <value>{model}, {serial} ({percent})</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddress.OptionWithoutBattery" xml:space="preserve">
+        <value>{model}, {serial} (no reading yet)</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddress.OptionUnauthorized" xml:space="preserve">
+        <value>{model}, {serial} (allow USB debugging on the phone)</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddressCustom.Label" xml:space="preserve">
+        <value>Or enter a serial or address manually</value>
+    </data>
+    <data name="ConfigFlow.Device.AdbAddressCustom.Description" xml:space="preserve">
+        <value>Overrides the list above when filled in. Use the serial as adb lists it, or host:port for a phone on wireless debugging that is not connected yet.</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothName.Label" xml:space="preserve">
+        <value>Bluetooth device name</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothName.Description" xml:space="preserve">
+        <value>The device's name as your system shows it, for example "CORSAIR HS80 MAX". Connect the device and reopen this step to pick it from a list instead. Android phones do not report their battery over Bluetooth: go back and pick "Android phone (adb)".</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothName.ListDescription" xml:space="preserve">
+        <value>Pick the device from the list of currently connected Bluetooth devices. Not listed? Enter its name manually below. Android phones do not report their battery over Bluetooth: go back and pick "Android phone (adb)".</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothName.OptionWithBattery" xml:space="preserve">
+        <value>{name} ({percent})</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothName.OptionWithoutBattery" xml:space="preserve">
+        <value>{name} (no reading yet)</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothNameCustom.Label" xml:space="preserve">
+        <value>Or enter a name manually</value>
+    </data>
+    <data name="ConfigFlow.Device.BluetoothNameCustom.Description" xml:space="preserve">
+        <value>Overrides the list above when filled in. Use this for a device that is not connected right now - it must match the name exactly as your system shows it.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectDevice.Label" xml:space="preserve">
+        <value>Device</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectDevice.ListDescription" xml:space="preserve">
+        <value>Devices on this network with the KDE Connect app open. Not listed? Enter its address below.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectDevice.Option" xml:space="preserve">
+        <value>{name}</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectDevice.OptionNotFound" xml:space="preserve">
+        <value>{name} (not found right now)</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectHost.Label" xml:space="preserve">
+        <value>Address</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectHost.Description" xml:space="preserve">
+        <value>No KDE Connect device was found on this network. Open the KDE Connect app on the device and reopen this step, or enter the device's IP address.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectHostCustom.Label" xml:space="preserve">
+        <value>Or enter an address manually</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectHostCustom.Description" xml:space="preserve">
+        <value>Overrides the list above when filled in. The device is then always reached at this IP address instead of being looked up on the network.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Title" xml:space="preserve">
+        <value>Pair with {name}</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Description" xml:space="preserve">
+        <value>Accept the pairing request from "{computer}" in the KDE Connect app on {name}. Check that it shows the code below, then select Continue.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Code" xml:space="preserve">
+        <value>Code</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Waiting" xml:space="preserve">
+        <value>{name} has not accepted the request yet. Accept it in the KDE Connect app, then select Continue.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Expired" xml:space="preserve">
+        <value>The request timed out, so a new one was sent. Check the new code and accept it on the device.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Rejected" xml:space="preserve">
+        <value>The pairing request was declined on the device.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.Lost" xml:space="preserve">
+        <value>The connection to the device was lost. Try again.</value>
+    </data>
+    <data name="ConfigFlow.Device.KdeConnectPair.ConnectFailed" xml:space="preserve">
+        <value>Could not connect to the device. Make sure the KDE Connect app is open on it and that it is on the same network as this computer.</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Label" xml:space="preserve">
+        <value>Icon</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Phone" xml:space="preserve">
+        <value>Phone</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Tablet" xml:space="preserve">
+        <value>Tablet</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Headset" xml:space="preserve">
+        <value>Headset</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.VrHeadset" xml:space="preserve">
+        <value>VR headset</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Earbuds" xml:space="preserve">
+        <value>Earbuds</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Speaker" xml:space="preserve">
+        <value>Speaker</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Mouse" xml:space="preserve">
+        <value>Mouse</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Keyboard" xml:space="preserve">
+        <value>Keyboard</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Controller" xml:space="preserve">
+        <value>Controller</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Pen" xml:space="preserve">
+        <value>Pen</value>
+    </data>
+    <data name="ConfigFlow.Device.Kind.Options.Other" xml:space="preserve">
+        <value>Other</value>
+    </data>
+    <data name="Issues.LinuxDeviceAccess.Title" xml:space="preserve">
+        <value>Linux needs a one-time permission to read a device</value>
+    </data>
+    <data name="Issues.LinuxDeviceAccess.Description" xml:space="preserve">
+        <value>Connected, but Linux lets only root open it, so the battery cannot be read: {devices}. A one-time udev rule from the Linux setup guide fixes this; then unplug and replug the device.</value>
+    </data>
+    <data name="Issues.LinuxDeviceAccess.Action" xml:space="preserve">
+        <value>Open setup guide</value>
+    </data>
+    <data name="Issues.LinuxDeviceAccess.Opened" xml:space="preserve">
+        <value>The Linux setup guide opened in your browser. This problem disappears once the device can be read.</value>
+    </data>
+    <data name="Issues.LinuxDeviceAccess.OpenFailed" xml:space="preserve">
+        <value>Your browser could not be opened. The Linux setup guide is at {url}</value>
+    </data>
+    <data name="Issues.Unknown" xml:space="preserve">
+        <value>This problem is no longer known to the plugin.</value>
+    </data>
+</root>
