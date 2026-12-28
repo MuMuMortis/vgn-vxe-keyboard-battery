@@ -15,7 +15,7 @@ jobs:
       source: src/DeviceBatteryInfo
       changelog: ${{ github.event.release.body }}
       test-path: tests/DeviceBatteryInfo.Tests/DeviceBatteryInfo.Tests.csproj
-      # The GitHub-hosted macOS runner stays queued; conformance was verified locally and on Linux/Windows.
-      run-stub-host: false
+      # GitHub-hosted macOS runners are capacity-constrained; run the conformance stub host on Linux and Windows only.
+      runners: '{"osx-arm64": ""}'
       upload-artifact: true
       artifact-retention-days: 7
