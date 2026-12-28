@@ -12,7 +12,7 @@ original.
   keyboard large. Colours, icons and what each widget shows are up to you.
 - **Variables and events** for every keyboard: put the level, the charging state or the time to full on
   any button, and react when charging starts or stops or the battery runs low.
-- Runs on **Windows**, **macOS** (Apple silicon) and **Linux**.
+- Runs on **Windows** and **Linux**.
 
 ## Supported keyboards
 
@@ -71,7 +71,7 @@ This project is released under the [MIT license](LICENSE).
 
 - **两个 Widget**：**Battery panel** 可以同时显示多把键盘，**Battery tile** 用大号样式显示一把键盘。颜色、图标和显示的设备都由你决定。
 - **每把键盘都有变量和事件**：可以把电量、充电状态或充满所需时间显示在任意按钮上，也可以在开始/停止充电或电量低时触发自动化。
-- 支持 **Windows**、**macOS**（Apple 芯片）和 **Linux**。
+- 支持 **Windows** 和 **Linux**。
 
 ### 支持的键盘
 
