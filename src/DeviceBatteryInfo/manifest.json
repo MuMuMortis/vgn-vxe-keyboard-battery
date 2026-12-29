@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "id": "com.mumumortis.vgn-vxe-keyboard-battery",
   "name": "VGN/VXE Keyboard Battery",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Battery levels for VGN and VXE keyboards over their 2.4G dongle or cable, with a custom deck widget.",
   "icon": "Assets/icon.svg",
   "entrypoints": {
