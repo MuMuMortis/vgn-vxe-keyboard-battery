@@ -1,4 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="#FFFFFF">
-    <path
-        d="M360-168Zm-24 72q-20.4 0-34.2-13.8Q288-123.6 288-144v-600q0-20.4 13.8-34.2Q315.6-792 336-792h72v-72h144v72h72q20.4 0 34.2 13.8Q672-764.4 672-744v288q-19 0-36.97 3-17.96 3-35.03 9v-276H360v552h108q8 20 18.5 38T511-96H336Zm300 0v-108H528v-72h108v-108h72v108h108v72H708v108h-72Z" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="32" x2="480" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2B3A86"/>
+      <stop offset="1" stop-color="#0A0E21"/>
+    </linearGradient>
+    <linearGradient id="kb" x1="128" y1="206" x2="384" y2="446" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C9D4FF"/>
+    </linearGradient>
+    <linearGradient id="bat" x1="330" y1="70" x2="470" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7CFFCE"/>
+      <stop offset="1" stop-color="#17B87B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="310" y="62" width="152" height="82" rx="20" fill="url(#bat)"/>
+  <rect x="466" y="86" width="16" height="34" rx="6" fill="#4DF0A9"/>
+  <path d="M398 74 L362 114 H392 L378 142 L428 96 H396 Z" fill="#061225"/>
+  <rect x="56" y="212" width="400" height="236" rx="42" fill="#060B1B" opacity=".45"/>
+  <rect x="56" y="200" width="400" height="236" rx="42" fill="url(#kb)"/>
+  <g fill="#4658AC">
+    <rect x="84" y="240" width="36" height="34" rx="8"/>
+    <rect x="132" y="240" width="36" height="34" rx="8"/>
+    <rect x="180" y="240" width="36" height="34" rx="8"/>
+    <rect x="228" y="240" width="36" height="34" rx="8"/>
+    <rect x="276" y="240" width="36" height="34" rx="8"/>
+    <rect x="324" y="240" width="36" height="34" rx="8"/>
+    <rect x="372" y="240" width="36" height="34" rx="8"/>
+    <rect x="84" y="284" width="36" height="34" rx="8"/>
+    <rect x="132" y="284" width="36" height="34" rx="8"/>
+    <rect x="180" y="284" width="36" height="34" rx="8"/>
+    <rect x="228" y="284" width="36" height="34" rx="8"/>
+    <rect x="276" y="284" width="36" height="34" rx="8"/>
+    <rect x="324" y="284" width="36" height="34" rx="8"/>
+    <rect x="372" y="284" width="36" height="34" rx="8"/>
+    <rect x="84" y="328" width="36" height="34" rx="8"/>
+    <rect x="132" y="328" width="36" height="34" rx="8"/>
+    <rect x="180" y="328" width="36" height="34" rx="8"/>
+    <rect x="228" y="328" width="36" height="34" rx="8"/>
+    <rect x="276" y="328" width="36" height="34" rx="8"/>
+    <rect x="324" y="328" width="36" height="34" rx="8"/>
+    <rect x="372" y="328" width="36" height="34" rx="8"/>
+    <rect x="84" y="372" width="36" height="34" rx="8"/>
+    <rect x="132" y="372" width="36" height="34" rx="8"/>
+    <rect x="180" y="372" width="36" height="34" rx="8"/>
+    <rect x="228" y="372" width="132" height="34" rx="8"/>
+    <rect x="372" y="372" width="36" height="34" rx="8"/>
+  </g>
 </svg>
