@@ -1,5 +1,12 @@
 # VGN/VXE Keyboard Battery
 
+<a href="https://macro-deck.app/store/com.mumumortis.vgn-vxe-keyboard-battery">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://assets.macro-deck.app/branding/Open%20in%20the%20Macro%20Deck%20Store%20Badge%20Dark.png">
+    <img alt="Open in the Macro Deck Store" src="https://assets.macro-deck.app/branding/Open%20in%20the%20Macro%20Deck%20Store%20Badge%20Light.png" height="56">
+  </picture>
+</a>
+
 A Macro Deck 3 plugin that shows the battery level of VGN and VXE keyboards on your deck, read over
 the 2.4G dongle or the USB cable.
 
@@ -36,9 +43,9 @@ not listed above. A model that is not listed does not work, even if it is the sa
 
 ## Getting started
 
-1. Install the `.macroDeckPlugin` file from the repository's Releases page (or build it yourself,
-   see [docs/development.md](docs/development.md)). Macro Deck warns that the package is not signed from
-   the store; accept that warning.
+1. Install **VGN/VXE Keyboard Battery** from the [Macro Deck Store](https://macro-deck.app/store/com.mumumortis.vgn-vxe-keyboard-battery)
+   (in Macro Deck open **Store** and search for it). For development builds, see
+   [docs/development.md](docs/development.md).
 2. Open Macro Deck's **Integrations** page, open **VGN/VXE Keyboard Battery** and add a configuration
    (one per keyboard):
    - enter a **Display name** (for example `VXE V87`),
@@ -93,7 +100,7 @@ This project is released under the [MIT license](LICENSE).
 
 ### 使用方法
 
-1. 从本仓库的 Releases 页面安装 `.macroDeckPlugin` 文件（也可以参考 [docs/development.md](docs/development.md) 自行编译）。这个安装包没有商店签名，Macro Deck 会提示未签名，确认继续即可。
+1. 在 **Macro Deck 商店**（[商店页面](https://macro-deck.app/store/com.mumumortis.vgn-vxe-keyboard-battery)；或打开 Macro Deck 的 **商店** 搜索 **VGN/VXE Keyboard Battery**）安装。开发构建见 [docs/development.md](docs/development.md)。
 2. 打开 Macro Deck 的 **集成** 页面，进入 **VGN/VXE Keyboard Battery**，添加配置（每把键盘一个）：
    - 填写 **Display name**（例如 `VXE V87`）；
    - 选择 **Brand**（`VXE` 或 `VGN`）和 **Model**。
